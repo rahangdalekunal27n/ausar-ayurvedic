@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ausar Plus Ayurveda | Healing Through Nature</title>
+<meta name="description" content="Ausar Plus Ayurveda: Ayurvedic syrups, capsules, oils and skincare from Gondia, Maharashtra. Order on WhatsApp.">
+<link rel="icon" href="logo.webp"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f7ef;--bg2:#e6eddb;--ink:#14231a;--mut:#51614f;--card:#fff;--line:#d5dfc7;--forest:#0d2a1b;--moss:#1f5a3a;--vio:#5a3c9b;--tur:#e3a72f;--btn:#1f5a3a;--btni:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0a1810;--bg2:#10231a;--ink:#eaf1e2;--mut:#9fb19c;--card:#14281d;--line:#244032;--btn:#e3a72f;--btni:#14231a}}
+:root[data-theme=dark]{--bg:#0a1810;--bg2:#10231a;--ink:#eaf1e2;--mut:#9fb19c;--card:#14281d;--line:#244032;--btn:#e3a72f;--btni:#14231a}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 Hind,system-ui,sans-serif}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:700;line-height:1.1;margin:0}
+img{max-width:100%;display:block}a{color:inherit}
+.w{max-width:1180px;margin:0 auto;padding:0 22px}
+section{padding:84px 0}
+h2.t{font-size:clamp(30px,4.6vw,48px);margin-bottom:12px}.sub{color:var(--mut);max-width:60ch;margin:0 0 36px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--btn);color:var(--btni);border:0;border-radius:999px;padding:13px 24px;font:600 16px Hind,sans-serif;text-decoration:none;cursor:pointer}
+.btn.wa{background:#1fa855;color:#fff}.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor}.btn.sm{padding:8px 16px;font-size:14px}
+:focus-visible{outline:3px solid var(--tur);outline-offset:2px}
+#ld{position:fixed;inset:0;z-index:99;background:var(--forest);display:grid;place-items:center;text-align:center;color:#fff;transition:opacity .7s,visibility .7s}
+#ld.out{opacity:0;visibility:hidden}#ld img{width:180px;margin:0 auto 22px;border-radius:14px;animation:pop 1.2s ease both}
+#ld h1{font-size:44px;letter-spacing:.02em;animation:up 1s .3s ease both}#ld p{color:#b9d3b8;margin:6px 0 26px;animation:up 1s .5s ease both}
+#ld i{display:block;width:160px;height:3px;margin:0 auto;background:rgba(255,255,255,.15);border-radius:3px;overflow:hidden}#ld i:after{content:"";display:block;height:100%;background:var(--tur);animation:bar 1.8s ease forwards}
+@keyframes pop{from{opacity:0;transform:scale(.8)}}@keyframes up{from{opacity:0;transform:translateY(14px)}}@keyframes bar{from{width:0}to{width:100%}}
+#hd{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;display:flex;align-items:center;gap:18px;padding:10px 22px;background:rgba(13,42,27,.78);backdrop-filter:blur(12px);color:#fff}
+body:before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:49;background:#0d2a1b}
+#hd .brand img{height:54px;width:auto;border-radius:10px;background:#fff;padding:3px}#nv{display:flex;gap:22px;margin-left:auto}#nv a{text-decoration:none;font-weight:500;opacity:.9}#nv a:hover{opacity:1;color:var(--tur)}
+#mb{display:none;background:none;border:0;color:#fff;font-size:26px;margin-left:auto}
+.hero{position:relative;min-height:100svh;padding:0;display:flex;align-items:flex-end;color:#fff;background:linear-gradient(135deg,#0d2a1b,#2b1b57)}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(8,24,15,.92) 8%,rgba(8,24,15,.35) 55%,rgba(8,24,15,.55))}
+.hc{position:relative;padding-top:140px;padding-bottom:64px}.hc h2{font-size:clamp(42px,8vw,96px);max-width:12ch;letter-spacing:-.01em}
+.hc p{max-width:52ch;font-size:19px;color:#e3eedc;margin:20px 0 28px}.row{display:flex;gap:14px;flex-wrap:wrap}.hrs{margin-top:26px;font-size:15px;color:#b9d3b8}
+.stats{background:var(--forest);color:#fff;padding:34px 0}.stats .w{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.stats b{display:block;font:700 clamp(28px,4vw,42px) Fraunces,serif;color:var(--tur)}.stats span{font-size:15px;color:#c3d6c0}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:30px}.chip{border:1.5px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:8px 18px;font:500 15px Hind,sans-serif;cursor:pointer}.chip.on{background:var(--moss);border-color:var(--moss);color:#fff}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.ph{position:relative;aspect-ratio:4/5;background:var(--bg2);overflow:hidden}.ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.card:hover .ph img{transform:scale(1.04)}
+.tag{position:absolute;left:12px;top:12px;background:rgba(13,42,27,.85);color:#fff;border-radius:999px;font-size:13px;padding:3px 12px}
+.ci{padding:18px;display:flex;flex-direction:column;gap:6px;flex:1}.ci h3{font-size:21px}.sz{margin:0;color:var(--mut);font-size:15px}
+.pr{display:flex;align-items:baseline;gap:10px;margin:6px 0 12px}.pr b{font:700 22px Fraunces,serif}.pr s{color:var(--mut)}.ci .btn{margin-top:auto}
+.why{background:var(--bg2)}.wg{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:34px}.wg h3{font-size:22px;margin-bottom:8px;border-top:3px solid var(--tur);padding-top:16px}.wg p{margin:0;color:var(--mut)}
+.founder{background:var(--forest);color:#fff}.fg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
+.fp{aspect-ratio:4/5;border-radius:200px 200px 24px 24px;background:linear-gradient(160deg,#2d6a43,#5a3c9b);display:grid;place-items:center;font:700 96px Fraunces,serif;color:rgba(255,255,255,.9);position:relative}
+.fp small{position:absolute;bottom:18px;font:500 13px Hind;color:#d8e6d4;padding:0 20px;text-align:center}
+blockquote{margin:0 0 22px;font:500 clamp(22px,3vw,32px)/1.35 Fraunces,serif}.founder p{color:#c9dac5;max-width:60ch}
+.fs{display:flex;gap:34px;margin:26px 0;flex-wrap:wrap}.fs b{display:block;font:700 32px Fraunces,serif;color:var(--tur)}.fs span{font-size:14px;color:#c3d6c0}
+#tg{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:22px}
+.tm{text-align:center}.av{width:112px;height:112px;margin:0 auto 12px;border-radius:50%;display:grid;place-items:center;font:700 34px Fraunces,serif;color:#fff;background:linear-gradient(140deg,var(--moss),var(--vio))}
+.tm h3{font-size:18px;margin-bottom:2px}.tm p{margin:0;color:var(--mut);font-size:15px;line-height:1.4}
+.tg3{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:26px}.ts{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}.ts p{margin:0 0 16px}.ts b{display:block}.ts span{color:var(--mut);font-size:15px}
+.vg{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:stretch}.vg dl{margin:0 0 22px}.vg dt{font-weight:600}.vg dd{margin:0 0 14px;color:var(--mut)}
+.mp{border-radius:22px;background:linear-gradient(150deg,var(--moss),var(--forest));color:#fff;padding:36px;display:flex;flex-direction:column;justify-content:flex-end;gap:16px;min-height:300px}.mp h3{font-size:28px}
+footer{background:var(--forest);color:#c3d6c0;padding:44px 0 90px;font-size:15px}footer .w{display:flex;gap:30px;justify-content:space-between;flex-wrap:wrap}footer img{height:54px;border-radius:8px;margin-bottom:10px}footer small{display:block;margin-top:22px;opacity:.8}
+#fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;width:58px;height:58px;border-radius:50%;background:#1fa855;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}#fab svg{width:30px;fill:#fff}
+.md{position:fixed;inset:0;z-index:90;background:rgba(5,15,9,.7);display:grid;place-items:center;padding:20px;overflow:auto}.md[hidden]{display:none}
+#of .bx{background:var(--card);border-radius:24px;max-width:420px;padding:34px;text-align:center;border-top:6px solid var(--tur);animation:pop .5s ease both}#of h3{font-size:30px;margin-bottom:10px}#of p{color:var(--mut)}#of .btn{margin:6px}
+.ap{background:var(--card);color:var(--ink);border-radius:20px;width:min(900px,100%);max-height:92vh;display:flex;flex-direction:column;overflow:hidden}
+.ah,.af{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px;border-bottom:1px solid var(--line)}.af{border:0;border-top:1px solid var(--line)}
+.tabs{display:flex;gap:8px;padding:12px 20px 0}.tabs button{border:0;background:var(--bg2);color:var(--ink);padding:8px 16px;border-radius:10px 10px 0 0;font:600 15px Hind}.tabs .on{background:var(--moss);color:#fff}
+#ab{padding:20px;overflow:auto;display:grid;gap:14px}#ab label{display:grid;gap:4px;font-weight:600;font-size:14px}#ab label.ck{display:flex;gap:8px;align-items:center}
+#ab input:not([type=checkbox]),#ab textarea{font:400 15px Hind;padding:9px 11px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
+.ar{display:grid;grid-template-columns:64px 1fr;gap:10px 14px;padding:14px;border:1px solid var(--line);border-radius:14px;align-items:center}.ar>img{width:64px;height:64px;object-fit:cover;border-radius:10px}
+.ar .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px}.ar .x{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap;align-items:center}.del{background:none;border:0;color:#c0392b;font:600 14px Hind;cursor:pointer}
+.rv{opacity:0;transform:translateY(18px);transition:.7s}.rv.in{opacity:1;transform:none}
+@media(max-width:820px){#nv{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--forest);padding:8px 22px}#nv.open{display:flex}#nv a{padding:12px 0}#mb{display:block}#hd .btn{display:none}.fg,.vg{grid-template-columns:1fr}.stats .w{grid-template-columns:1fr 1fr}section{padding:60px 0}.fp{max-width:300px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+.av,.fp{overflow:hidden}.av img,.fp img{width:100%;height:100%;object-fit:cover}</style>
+</head>
+<body>
+<div id="ld"><div><img class="lg" src="logo.webp" alt=""><h1>Ausar Plus</h1><p>Healing through nature</p><i></i></div></div>
+<header id="hd"><a class="brand" href="#top"><img class="lg" src="logo.webp" alt="Ausar Plus"></a>
+<nav id="nv"><a href="#products">Products</a><a href="#about">Why Ausar Plus</a><a href="#founder">Founder</a><a href="#team">Team</a><a href="#visit">Visit us</a></nav>
+<a class="btn wa sm wl" target="_blank" rel="noopener">Order on WhatsApp</a><button id="mb" aria-label="Menu">&#9776;</button></header>
+<main>
+<section id="top" class="hero"><video autoplay muted loop playsinline preload="auto" src="hero.mp4"></video><div class="shade"></div>
+<div class="w hc"><h2>Pure Ayurveda, made for modern life.</h2><p>Premium Ayurvedic syrups, capsules, oils and skincare, crafted with botanical extracts and no harsh chemicals. Trusted by families across Maharashtra and beyond.</p>
+<div class="row"><a class="btn" href="#products">Shop our range</a><a class="btn wa wl" target="_blank" rel="noopener">Order on WhatsApp</a></div><div class="hrs" id="hrs"></div></div></section>
+<div class="stats"><div class="w"><div><b>15000+</b><span>Consumers</span></div><div><b>18</b><span>Hospitals recommend our products</span></div><div><b>8</b><span>Research labs and plants</span></div><div><b>150</b><span>Awards received</span></div></div></div>
+<section id="products"><div class="w"><h2 class="t">Our products</h2><p class="sub">Tap Order on WhatsApp under any product and we will confirm availability and delivery with you directly.</p><div class="chips" id="chips"></div><div id="grid"></div></div></section>
+<section id="about" class="why"><div class="w"><h2 class="t">Why families choose Ausar Plus</h2><p class="sub">We bring traditional herbal wisdom together with modern quality control.</p>
+<div class="wg"><div class="rv"><h3>Pure botanicals</h3><p>Ethically sourced herbs, tested for purity.</p></div><div class="rv"><h3>Science backed</h3><p>Formulations informed by research and traditional use.</p></div><div class="rv"><h3>Safety first</h3><p>Made in GMP facilities with strict quality checks.</p></div><div class="rv"><h3>Dedicated research team</h3><p>A team focused on harmless products that work for you.</p></div></div></div></section>
+<section id="founder" class="founder"><div class="w fg"><div class="fp" role="img" aria-label="Kamlesh Bagde">KB<small>Photo coming soon</small></div><div>
+<h2 class="t">Rooted in nature, driven by purpose</h2><blockquote>&ldquo;Ayurveda is not just a practice, it is a way of life. Every product we create carries the wisdom of generations, to bring balance, healing and harmony to your everyday life.&rdquo;</blockquote>
+<p>Kamlesh Bagde founded Ausar Plus Ayurveda with a single belief: nature holds the answer to modern wellness challenges. Drawing on the ancient science of Ayurveda, he built a brand that blends time-honoured herbal traditions with the needs of today&rsquo;s health-conscious generation. Under his leadership, Ausar Plus has grown from a local vision into a trusted name across Maharashtra.</p>
+<div class="fs"><div><b>5+</b><span>Cities served</span></div><div><b>100%</b><span>Natural ingredients</span></div><div><b>1000+</b><span>Happy customers</span></div></div>
+<strong>Kamlesh Bagde</strong><br><span>CEO and Founder, Ausar Plus Ayurveda</span></div></div></section>
+<section id="team"><div class="w"><h2 class="t">The people behind Ausar Plus</h2><p class="sub">A team united by a love for Ayurveda, serving you from head offices and branches across the region.</p><div id="tg"></div></div></section>
+<section class="why"><div class="w"><h2 class="t">What people say</h2><p class="sub">Stories from customers about their wellness journey.</p><div class="tg3">
+<div class="ts rv"><p>&ldquo;I feel rejuvenated after using their herbal wellness products. The glow and energy are real.&rdquo;</p><b>Riya Sharma</b><span>Health enthusiast</span></div>
+<div class="ts rv"><p>&ldquo;The ingredients feel premium and natural. They helped my digestion and skin without harsh side effects.&rdquo;</p><b>Anil Patel</b><span>Wellness seeker</span></div>
+<div class="ts rv"><p>&ldquo;Fast delivery and caring service. The oils and syrups are beautifully packaged and effective.&rdquo;</p><b>Priya Deshmukh</b><span>Daily wellness user</span></div></div></div></section>
+<section id="visit"><div class="w vg"><div><h2 class="t">Visit us in Gondia</h2><dl><dt>Address</dt><dd>Ring Road, Dominos I-Feel Tower, Kudwa, Gondia 441614, Maharashtra</dd><dt>Call us</dt><dd id="vph"></dd><dt>Email</dt><dd>info@ausarplusayurveda.com</dd><dt>Open</dt><dd id="vhr"></dd><dt>We serve</dt><dd>Gondia, Nagpur, Tirora, Waraseoni, Balaghat and Baihar</dd></dl></div>
+<div class="mp"><h3>Find the store on the map</h3><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Ausar%20Plus%20Dominos%20I-Feel%20Tower%20Kudwa%20Gondia">Open in Google Maps</a></div></div></section>
+</main>
+<footer><div class="w"><div><img class="lg" src="logo.webp" alt="Ausar Plus"><div>Healing through nature. Since 2018.</div></div><div>Ring Road, Kudwa, Gondia 441614<br><span id="fph"></span></div><div><a href="#products">Products</a><br><a href="#team">Team</a><br><a href="#visit">Visit us</a></div></div>
+<div class="w"><small>Ayurvedic proprietary medicines. Read the label and consult a qualified physician before use. &copy; Ausar Plus. All rights reserved. &nbsp;|&nbsp; <a href="admin.html">Admin login</a></small></div></footer>
+<a id="fab" class="wl" target="_blank" rel="noopener" aria-label="Order on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm5.2 14c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.1.1.3 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg></a>
+<div id="of" class="md" hidden><div class="bx"><h3 id="oft"></h3><p id="ofx"></p><a class="btn wa" id="ofw" target="_blank" rel="noopener">Claim on WhatsApp</a><button class="btn ghost" id="ofc">Maybe later</button></div></div>
+<script id="fd" type="application/json">{
+ "wa": "919673030684",
+ "ph": "+91 96730 30684",
+ "hrs": "10 AM to 10 PM",
+ "offer": {
+  "on": 1,
+  "t": "Today's special offer",
+  "x": "Message us on WhatsApp today to know the special price on your favourite Ausar Plus products."
+ },
+ "founder": {
+  "i": ""
+ },
+ "team": [
+  {
+   "id": 1,
+   "n": "Dr. Rekha P Agrawal",
+   "r": "Head office",
+   "c": "Surat",
+   "i": ""
+  },
+  {
+   "id": 2,
+   "n": "Mrs. Pratima Soni",
+   "r": "Mini head office",
+   "c": "Gondia",
+   "i": ""
+  },
+  {
+   "id": 3,
+   "n": "Ms. Tambika",
+   "r": "Branch manager",
+   "c": "Baihar",
+   "i": ""
+  },
+  {
+   "id": 4,
+   "n": "Ms. Vaishnavi",
+   "r": "D.O.",
+   "c": "Gondia",
+   "i": ""
+  },
+  {
+   "id": 5,
+   "n": "Mr. Kailash",
+   "r": "D.O.",
+   "c": "Gondia",
+   "i": ""
+  },
+  {
+   "id": 6,
+   "n": "Mr. Manish",
+   "r": "Branch manager",
+   "c": "Waraseoni",
+   "i": ""
+  },
+  {
+   "id": 7,
+   "n": "Mr. Sahil",
+   "r": "Branch manager",
+   "c": "Waraseoni",
+   "i": ""
+  },
+  {
+   "id": 8,
+   "n": "Mr. Khomendra",
+   "r": "Branch manager",
+   "c": "Balaghat",
+   "i": ""
+  },
+  {
+   "id": 9,
+   "n": "Ms. Divya",
+   "r": "Branch manager",
+   "c": "Balaghat",
+   "i": ""
+  },
+  {
+   "id": 10,
+   "n": "Ms. Alisha",
+   "r": "Branch manager",
+   "c": "Nagpur",
+   "i": ""
+  },
+  {
+   "id": 11,
+   "n": "Mr. Monu",
+   "r": "Branch manager",
+   "c": "Nagpur",
+   "i": ""
+  },
+  {
+   "id": 12,
+   "n": "Mr. Sohel",
+   "r": "Branch manager",
+   "c": "Gondia",
+   "i": ""
+  },
+  {
+   "id": 13,
+   "n": "Mr. Bharat",
+   "r": "Branch manager",
+   "c": "Gondia",
+   "i": ""
+  }
+ ],
+ "products": [
+  {
+   "id": 1,
+   "n": "Tulsi 7 Drop",
+   "s": "30 ml",
+   "c": "Wellness",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p1.webp"
+  },
+  {
+   "id": 2,
+   "n": "Sun Screen Cream SPF 50",
+   "s": "50 gm",
+   "c": "Skin & Hair",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p2.webp"
+  },
+  {
+   "id": 3,
+   "n": "Stone Crusher Capsule",
+   "s": "500 mg, 60 capsules",
+   "c": "Kidney & Liver",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p3.webp"
+  },
+  {
+   "id": 4,
+   "n": "Stone Crusher Syrup",
+   "s": "200 ml",
+   "c": "Kidney & Liver",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p4.webp"
+  },
+  {
+   "id": 5,
+   "n": "Shilajit Premium",
+   "s": "Capsules",
+   "c": "Men's Power",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p5.webp"
+  },
+  {
+   "id": 6,
+   "n": "Horse Power Capsules",
+   "s": "500 mg, 30 capsules",
+   "c": "Men's Power",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p6.webp"
+  },
+  {
+   "id": 7,
+   "n": "PIL-M6 Cream",
+   "s": "50 gm",
+   "c": "Piles & Digestion",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p7.webp"
+  },
+  {
+   "id": 8,
+   "n": "PIL-M6 Capsule",
+   "s": "500 mg, 60 capsules",
+   "c": "Piles & Digestion",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p8.webp"
+  },
+  {
+   "id": 9,
+   "n": "PIL-M6 Powder",
+   "s": "200 gm",
+   "c": "Piles & Digestion",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p9.webp"
+  },
+  {
+   "id": 10,
+   "n": "Kabjaran Pachan Churan",
+   "s": "100 gm",
+   "c": "Piles & Digestion",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p10.webp"
+  },
+  {
+   "id": 11,
+   "n": "Rumi Care Oil",
+   "s": "50 ml",
+   "c": "Joint & Pain",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p11.webp"
+  },
+  {
+   "id": 12,
+   "n": "Ortho Care Capsules",
+   "s": "500 mg, 60 capsules",
+   "c": "Joint & Pain",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p12.webp"
+  },
+  {
+   "id": 13,
+   "n": "LIV-M10 Sawras",
+   "s": "200 ml",
+   "c": "Kidney & Liver",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p13.webp"
+  },
+  {
+   "id": 14,
+   "n": "Life-Booster Multivitamin Syrup",
+   "s": "200 ml",
+   "c": "Wellness",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p14.webp"
+  },
+  {
+   "id": 15,
+   "n": "Dry Fruit Protein Powder",
+   "s": "500 gm",
+   "c": "Wellness",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p15.webp"
+  },
+  {
+   "id": 16,
+   "n": "Cough Syrup",
+   "s": "100 ml",
+   "c": "Wellness",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p16.webp"
+  },
+  {
+   "id": 17,
+   "n": "Charcoal Face Wash",
+   "s": "100 ml",
+   "c": "Skin & Hair",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p17.webp"
+  },
+  {
+   "id": 18,
+   "n": "Charcoal Glycerine Soap",
+   "s": "100 gm",
+   "c": "Skin & Hair",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p18.webp"
+  },
+  {
+   "id": 19,
+   "n": "18 Herbs Hair Oil",
+   "s": "100 ml",
+   "c": "Skin & Hair",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "p19.webp"
+  }
+ ]
+}</script>
+<script>
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s),E={'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'},esc=t=>String(t??'').replace(/[&<>"']/g,c=>E[c]);
+let S=null,cat='All';
+const wa=t=>`https://wa.me/${S.wa}?text=${encodeURIComponent(t)}`;
+const io=new IntersectionObserver(l=>l.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.15}),obs=()=>$$('.rv:not(.in)').forEach(e=>io.observe(e));
+function links(){$$('.wl').forEach(a=>a.href=wa('Hello Ausar Plus, I would like to place an order.'));$('#hrs').textContent='Open '+S.hrs+'  |  Call '+S.ph;$('#vph').textContent=S.ph;$('#vhr').textContent=S.hrs;$('#fph').textContent='Call '+S.ph}
+function prods(){const vis=S.products.filter(p=>p.v),cs=['All',...new Set(vis.map(p=>p.c))];if(!cs.includes(cat))cat='All';
+$('#chips').innerHTML=cs.map(c=>`<button class="chip${c===cat?' on':''}" data-c="${esc(c)}">${esc(c)}</button>`).join('');
+$('#grid').innerHTML=vis.filter(p=>cat==='All'||p.c===cat).map(p=>{const q=p.p>0;return `<article class="card"><div class="ph"><img src="${esc(p.i||'logo.webp')}" alt="${esc(p.n)}" loading="lazy"><span class="tag">${esc(p.c)}</span></div><div class="ci"><h3>${esc(p.n)}</h3><p class="sz">${esc(p.s)}</p><div class="pr"><b>${q?'&#8377;'+p.p:'Ask for price'}</b>${q&&p.m>p.p?`<s>&#8377;${p.m}</s>`:''}</div><a class="btn wa" target="_blank" rel="noopener" href="${wa('Hello Ausar Plus, I want to order: '+p.n+(p.s?' ('+p.s+')':'')+(q?' - Rs '+p.p:'')+'. Please confirm availability.')}">Order on WhatsApp</a></div></article>`}).join('')}
+$('#chips').onclick=e=>{const c=e.target.dataset.c;if(c){cat=c;prods()}};
+function team(){$('#tg').innerHTML=S.team.map(m=>`<div class="tm rv"><div class="av">${m.i?`<img src="${esc(m.i)}" alt="${esc(m.n)}" loading="lazy">`:esc((m.n.replace(/^(Dr|Mr|Mrs|Ms)\.?\s*/i,'')[0]||'?').toUpperCase())}</div><h3>${esc(m.n)}</h3><p>${esc(m.r)}${m.c?', '+esc(m.c):''}</p></div>`).join('');obs()}
+function founder(){if(S.founder&&S.founder.i)$('.fp').innerHTML=`<img src="${esc(S.founder.i)}" alt="Kamlesh Bagde">`}
+$('#mb').onclick=()=>$('#nv').classList.toggle('open');$('#nv').onclick=()=>$('#nv').classList.remove('open');obs();
+function offer(){const o=S.offer;if(!o||!o.on)return;try{if(sessionStorage.getItem('so')===o.t)return;sessionStorage.setItem('so',o.t)}catch(e){}
+$('#oft').textContent=o.t;$('#ofx').textContent=o.x;$('#ofw').href=wa('Hello Ausar Plus, I saw your offer: '+o.t+'. I would like to order.');$('#of').hidden=false}
+$('#ofc').onclick=()=>$('#of').hidden=true;
+const t0=Date.now();let gone=0;const bye=()=>{if(gone++)return;setTimeout(()=>{$('#ld').classList.add('out');setTimeout(()=>{$('#ld').remove();offer()},700)},Math.max(0,1800-(Date.now()-t0)))};
+const draw=()=>{links();prods();team();founder()};
+Promise.all([fetch('api.php?action=get&_='+Date.now()).then(r=>r.json()).then(j=>{if(!j.products)throw 0;S=j;draw()}).catch(()=>{S=JSON.parse(document.getElementById('fd').textContent);draw()}),new Promise(r=>addEventListener('load',r))]).then(bye);setTimeout(bye,5000);
+</script>
+</body>
+</html>
