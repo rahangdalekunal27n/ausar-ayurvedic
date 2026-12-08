@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Ausar Plus Admin</title><link rel="icon" href="assets/logo.webp">
+<style>
+:root{--g:#1f5a3a;--ink:#14231a;--mut:#51614f;--line:#d5dfc7;--bg:#f4f7ef;--tur:#e3a72f}*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);padding-bottom:84px}
+button,input,textarea,select{font:inherit}.btn{background:var(--g);color:#fff;border:0;border-radius:10px;padding:10px 18px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}.btn.o{background:#fff;color:var(--g);border:1.5px solid var(--g)}.btn.s{padding:6px 12px;font-size:14px}.btn:disabled{opacity:.5}
+input:not([type=checkbox]):not([type=file]),textarea,select{width:100%;padding:9px 11px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink)}:focus-visible{outline:3px solid var(--tur)}
+label{display:grid;gap:4px;font-weight:600;font-size:14px}label.ck{display:flex;align-items:center;gap:8px}
+#lg{max-width:380px;margin:12vh auto;background:#fff;border-radius:18px;padding:30px;display:grid;gap:14px;text-align:center;box-shadow:0 10px 40px rgba(0,0,0,.08)}#lg img{height:70px;margin:0 auto}#lg p{margin:0;color:#c0392b;min-height:1.4em;font-size:14px}
+header{background:#0d2a1b;color:#fff;display:flex;align-items:center;gap:14px;padding:10px 20px}header img{height:40px;border-radius:6px}header b{flex:1}header a,header button{color:#fff}
+.wrap{max-width:920px;margin:0 auto;padding:18px}.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}.tabs button{border:0;background:#e3ead6;padding:9px 16px;border-radius:10px;font-weight:600;cursor:pointer}.tabs .on{background:var(--g);color:#fff}
+.list{display:grid;gap:12px}.row{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;display:grid;grid-template-columns:76px 1fr;gap:12px 14px;align-items:start}
+.th{width:76px;height:76px;border-radius:12px;object-fit:cover;background:#e3ead6;display:grid;place-items:center;font:700 26px Georgia,serif;color:var(--g)}.th.r{border-radius:50%}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}.acts{grid-column:1/-1;display:flex;gap:10px;flex-wrap:wrap;align-items:center}.del{background:none;border:0;color:#c0392b;font-weight:600;cursor:pointer}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:14px;margin-bottom:16px}.card h3{margin:0}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:12px 18px calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:14px;align-items:center;justify-content:space-between;z-index:5}#st{font-size:14px;color:var(--mut)}#st.err{color:#c0392b}
+</style></head><body>
+<div id="lg"><img src="assets/logo.webp" alt="Ausar Plus"><h2 style="margin:0">Admin login</h2><input id="pw" type="password" placeholder="Password" autocomplete="current-password"><button class="btn" id="go">Log in</button><p id="le"></p></div>
+<div id="app" hidden><header><img src="assets/logo.webp" alt=""><b>Ausar Plus admin</b><a href="index.html" target="_blank">View website</a><button class="btn o s" id="lo">Log out</button></header>
+<div class="wrap"><div class="tabs" id="tabs"><button data-t="o">Daily offer</button><button data-t="p">Products</button><button data-t="t">Team</button><button data-t="s">Shop details</button></div><div id="ab"></div></div>
+<div class="bar"><span id="st">All changes saved</span><button class="btn" id="sv">Save changes</button></div></div>
+<input type="file" id="fi" accept="image/*" hidden>
+<script>
+const $=s=>document.querySelector(s),E={'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'},esc=t=>String(t??'').replace(/[&<>"']/g,c=>E[c]);
+let S,csrf='',tab='o',dirty=false,pick=null;
+const api=async(a,b)=>{const f=b instanceof FormData;const r=await fetch('api.php?action='+a,{method:b?'POST':'GET',credentials:'same-origin',headers:Object.assign({'X-CSRF':csrf},b&&!f?{'Content-Type':'application/json'}:{}),body:b?(f?b:JSON.stringify(b)):undefined});let j={};try{j=await r.json()}catch(e){}if(!r.ok)throw new Error(j.error||'Something went wrong. Please try again.');return j};
+const st=(t,e)=>{$('#st').textContent=t;$('#st').className=e?'err':''};const ch=()=>{dirty=true;st('You have unsaved changes')};
+async function enter(){S=await api('get');$('#lg').hidden=true;$('#app').hidden=false;draw()}
+$('#go').onclick=async()=>{try{const j=await api('login',{password:$('#pw').value});csrf=j.csrf;await enter();if(j.default){tab='s';draw();st('Please change the default password below',1)}}catch(e){$('#le').textContent=e.message}};
+$('#pw').onkeydown=e=>e.key==='Enter'&&$('#go').click();
+$('#lo').onclick=async()=>{await api('logout',{});location.reload()};
+(async()=>{try{const j=await api('check');if(j.ok){csrf=j.csrf;await enter()}}catch(e){}})();
+const ini=n=>(String(n).replace(/^(Dr|Mr|Mrs|Ms)\.?\s*/i,'')[0]||'?').toUpperCase();
+const th=(p,n,r)=>p?`<img class="th${r?' r':''}" src="${esc(p)}" alt="">`:`<div class="th${r?' r':''}">${esc(ini(n))}</div>`;
+function draw(){document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===tab));const b=$('#ab'),o=S.offer;
+if(tab==='o')b.innerHTML=`<div class="card"><h3>Offer pop-up</h3><p style="margin:0;color:#51614f">Visitors see this once when they open the website. Change it every day.</p><label class="ck"><input type="checkbox" data-o="on" ${o.on?'checked':''}> Show the offer pop-up</label><label>Offer title<input data-o="t" value="${esc(o.t)}" maxlength="100"></label><label>Offer details<textarea data-o="x" rows="4" maxlength="400">${esc(o.x)}</textarea></label></div>`;
+else if(tab==='s')b.innerHTML=`<div class="card"><h3>Shop details</h3><label>WhatsApp number for orders (with country code, e.g. 919673030684)<input data-s="wa" value="${esc(S.wa)}"></label><label>Phone number shown on the website<input data-s="ph" value="${esc(S.ph)}"></label><label>Opening hours<input data-s="hrs" value="${esc(S.hrs)}"></label></div>
+<div class="card"><h3>Founder photo</h3><div class="row" style="border:0;padding:0">${th(S.founder.i,'K')}<div class="acts"><button class="btn o s" data-up="founder">Upload photo</button>${S.founder.i?'<button class="del" data-clear="founder">Remove</button>':''}</div></div></div>
+<div class="card"><h3>Change password</h3><label>Current password<input id="op" type="password" autocomplete="current-password"></label><label>New password (at least 8 characters)<input id="np" type="password" autocomplete="new-password"></label><div><button class="btn" id="cp">Update password</button></div></div>`;
+else if(tab==='t')b.innerHTML=`<div style="margin-bottom:12px"><button class="btn" data-add="team">Add team member</button></div><div class="list">`+S.team.map((m,i)=>`<div class="row" data-l="team" data-i="${i}">${th(m.i,m.n,1)}<div class="g"><input data-k="n" value="${esc(m.n)}" placeholder="Name" aria-label="Name"><input data-k="r" value="${esc(m.r)}" placeholder="Role" aria-label="Role"><input data-k="c" value="${esc(m.c)}" placeholder="City" aria-label="City"></div><div class="acts"><button class="btn o s" data-up="team">${m.i?'Change photo':'Upload photo'}</button>${m.i?'<button class="del" data-clear="1">Remove photo</button>':''}<button class="btn o s" data-mv="-1">Move up</button><button class="btn o s" data-mv="1">Move down</button><button class="del" data-del>Delete member</button></div></div>`).join('')+'</div>';
+else b.innerHTML=`<div style="margin-bottom:12px"><button class="btn" data-add="products">Add product</button></div><datalist id="cats">${[...new Set(S.products.map(p=>p.c))].map(c=>`<option value="${esc(c)}">`).join('')}</datalist><div class="list">`+S.products.map((p,i)=>`<div class="row" data-l="products" data-i="${i}">${th(p.i,p.n)}<div class="g"><input data-k="n" value="${esc(p.n)}" placeholder="Product name" aria-label="Name"><input data-k="s" value="${esc(p.s)}" placeholder="Size (e.g. 200 ml)" aria-label="Size"><input data-k="p" type="number" min="0" value="${p.p}" placeholder="Price" aria-label="Price in rupees"><input data-k="m" type="number" min="0" value="${p.m}" placeholder="MRP" aria-label="MRP in rupees"><input data-k="c" list="cats" value="${esc(p.c)}" placeholder="Category" aria-label="Category"></div><div class="acts"><label class="ck"><input type="checkbox" data-k="v" ${p.v?'checked':''}> Show on website</label><button class="btn o s" data-up="products">Change photo</button><button class="btn o s" data-mv="-1">Move up</button><button class="btn o s" data-mv="1">Move down</button><button class="del" data-del>Delete product</button></div></div>`).join('')+'</div><p style="color:#51614f">Price 0 shows "Ask for price" on the website.</p>'}
+const ab=$('#ab');
+ab.oninput=ab.onchange=e=>{const t=e.target,v=t.type==='checkbox'?t.checked:t.type==='number'?Math.max(0,Number(t.value)||0):t.value,r=t.closest('.row');
+if(t.dataset.o)S.offer[t.dataset.o]=v;else if(t.dataset.s)S[t.dataset.s]=v;else if(r&&t.dataset.k)S[r.dataset.l][r.dataset.i][t.dataset.k]=v;else return;ch()};
+ab.onclick=async e=>{const t=e.target,r=t.closest('.row'),d=t.dataset;
+if(d.add){const l=S[d.add];l.unshift(d.add==='team'?{id:Date.now(),n:'New member',r:'Role',c:'City',i:''}:{id:Date.now(),n:'New product',s:'',c:'Wellness',p:0,m:0,v:1,i:''});ch();draw()}
+else if(d.mv!==undefined&&r){const l=S[r.dataset.l],i=+r.dataset.i,j=i+ +d.mv;if(j>=0&&j<l.length){[l[i],l[j]]=[l[j],l[i]];ch();draw()}}
+else if(d.del!==undefined&&r){if(d.sure){S[r.dataset.l].splice(r.dataset.i,1);ch();draw()}else{d.sure=1;t.textContent='Tap again to confirm'}}
+else if(d.up){pick={kind:d.up==='products'?'products':'team',set:p=>{d.up==='founder'?S.founder.i=p:S[r.dataset.l][r.dataset.i].i=p}};$('#fi').click()}
+else if(d.clear){d.clear==='founder'?S.founder.i='':S[r.dataset.l][r.dataset.i].i='';ch();draw()}
+else if(t.id==='cp'){try{await api('changepw',{old:$('#op').value,new:$('#np').value});st('Password updated');$('#op').value=$('#np').value=''}catch(x){st(x.message,1)}}};
+$('#fi').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f||!pick)return;st('Uploading photo...');
+try{const bm=await createImageBitmap(f),k=Math.min(1,900/Math.max(bm.width,bm.height)),c=document.createElement('canvas');c.width=Math.round(bm.width*k);c.height=Math.round(bm.height*k);c.getContext('2d').drawImage(bm,0,0,c.width,c.height);
+const bl=await new Promise(r=>c.toBlob(r,'image/webp',.85)),fd=new FormData();fd.append('kind',pick.kind);fd.append('f',bl,'p');const j=await api('upload',fd);pick.set(j.path);ch();draw()}catch(x){st(x.message||'Could not read this image. Try a JPG or PNG.',1)}};
+$('#sv').onclick=async()=>{$('#sv').disabled=true;st('Saving...');try{await api('save',S);dirty=false;st('Saved. Your website is updated.')}catch(x){st(x.message,1)}$('#sv').disabled=false};
+addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
+</script></body></html>

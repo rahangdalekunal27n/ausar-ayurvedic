@@ -1,0 +1,298 @@
+{
+ "wa": "919673030684",
+ "ph": "+91 96730 30684",
+ "hrs": "10 AM to 10 PM",
+ "offer": {
+  "on": 1,
+  "t": "Today's special offer",
+  "x": "Message us on WhatsApp today to know the special price on your favourite Ausar Plus products."
+ },
+ "founder": {
+  "i": ""
+ },
+ "team": [
+  {
+   "id": 1,
+   "n": "Dr. Rekha P Agrawal",
+   "r": "Head office",
+   "c": "Surat",
+   "i": ""
+  },
+  {
+   "id": 2,
+   "n": "Mrs. Pratima Soni",
+   "r": "Mini head office",
+   "c": "Gondia",
+   "i": ""
+  },
+  {
+   "id": 3,
+   "n": "Ms. Tambika",
+   "r": "Branch manager",
+   "c": "Baihar",
+   "i": ""
+  },
+  {
+   "id": 4,
+   "n": "Ms. Vaishnavi",
+   "r": "D.O.",
+   "c": "Gondia",
+   "i": ""
+  },
+  {
+   "id": 5,
+   "n": "Mr. Kailash",
+   "r": "D.O.",
+   "c": "Gondia",
+   "i": ""
+  },
+  {
+   "id": 6,
+   "n": "Mr. Manish",
+   "r": "Branch manager",
+   "c": "Waraseoni",
+   "i": ""
+  },
+  {
+   "id": 7,
+   "n": "Mr. Sahil",
+   "r": "Branch manager",
+   "c": "Waraseoni",
+   "i": ""
+  },
+  {
+   "id": 8,
+   "n": "Mr. Khomendra",
+   "r": "Branch manager",
+   "c": "Balaghat",
+   "i": ""
+  },
+  {
+   "id": 9,
+   "n": "Ms. Divya",
+   "r": "Branch manager",
+   "c": "Balaghat",
+   "i": ""
+  },
+  {
+   "id": 10,
+   "n": "Ms. Alisha",
+   "r": "Branch manager",
+   "c": "Nagpur",
+   "i": ""
+  },
+  {
+   "id": 11,
+   "n": "Mr. Monu",
+   "r": "Branch manager",
+   "c": "Nagpur",
+   "i": ""
+  },
+  {
+   "id": 12,
+   "n": "Mr. Sohel",
+   "r": "Branch manager",
+   "c": "Gondia",
+   "i": ""
+  },
+  {
+   "id": 13,
+   "n": "Mr. Bharat",
+   "r": "Branch manager",
+   "c": "Gondia",
+   "i": ""
+  }
+ ],
+ "products": [
+  {
+   "id": 1,
+   "n": "Tulsi 7 Drop",
+   "s": "30 ml",
+   "c": "Wellness",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p1.webp"
+  },
+  {
+   "id": 2,
+   "n": "Sun Screen Cream SPF 50",
+   "s": "50 gm",
+   "c": "Skin & Hair",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p2.webp"
+  },
+  {
+   "id": 3,
+   "n": "Stone Crusher Capsule",
+   "s": "500 mg, 60 capsules",
+   "c": "Kidney & Liver",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p3.webp"
+  },
+  {
+   "id": 4,
+   "n": "Stone Crusher Syrup",
+   "s": "200 ml",
+   "c": "Kidney & Liver",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p4.webp"
+  },
+  {
+   "id": 5,
+   "n": "Shilajit Premium",
+   "s": "Capsules",
+   "c": "Men's Power",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p5.webp"
+  },
+  {
+   "id": 6,
+   "n": "Horse Power Capsules",
+   "s": "500 mg, 30 capsules",
+   "c": "Men's Power",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p6.webp"
+  },
+  {
+   "id": 7,
+   "n": "PIL-M6 Cream",
+   "s": "50 gm",
+   "c": "Piles & Digestion",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p7.webp"
+  },
+  {
+   "id": 8,
+   "n": "PIL-M6 Capsule",
+   "s": "500 mg, 60 capsules",
+   "c": "Piles & Digestion",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p8.webp"
+  },
+  {
+   "id": 9,
+   "n": "PIL-M6 Powder",
+   "s": "200 gm",
+   "c": "Piles & Digestion",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p9.webp"
+  },
+  {
+   "id": 10,
+   "n": "Kabjaran Pachan Churan",
+   "s": "100 gm",
+   "c": "Piles & Digestion",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p10.webp"
+  },
+  {
+   "id": 11,
+   "n": "Rumi Care Oil",
+   "s": "50 ml",
+   "c": "Joint & Pain",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p11.webp"
+  },
+  {
+   "id": 12,
+   "n": "Ortho Care Capsules",
+   "s": "500 mg, 60 capsules",
+   "c": "Joint & Pain",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p12.webp"
+  },
+  {
+   "id": 13,
+   "n": "LIV-M10 Sawras",
+   "s": "200 ml",
+   "c": "Kidney & Liver",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p13.webp"
+  },
+  {
+   "id": 14,
+   "n": "Life-Booster Multivitamin Syrup",
+   "s": "200 ml",
+   "c": "Wellness",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p14.webp"
+  },
+  {
+   "id": 15,
+   "n": "Dry Fruit Protein Powder",
+   "s": "500 gm",
+   "c": "Wellness",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p15.webp"
+  },
+  {
+   "id": 16,
+   "n": "Cough Syrup",
+   "s": "100 ml",
+   "c": "Wellness",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p16.webp"
+  },
+  {
+   "id": 17,
+   "n": "Charcoal Face Wash",
+   "s": "100 ml",
+   "c": "Skin & Hair",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p17.webp"
+  },
+  {
+   "id": 18,
+   "n": "Charcoal Glycerine Soap",
+   "s": "100 gm",
+   "c": "Skin & Hair",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p18.webp"
+  },
+  {
+   "id": 19,
+   "n": "18 Herbs Hair Oil",
+   "s": "100 ml",
+   "c": "Skin & Hair",
+   "p": 0,
+   "m": 0,
+   "v": 1,
+   "i": "uploads/products/p19.webp"
+  }
+ ]
+}
